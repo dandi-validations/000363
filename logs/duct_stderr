@@ -1,0 +1,144 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:32:48,630 [    INFO] Validating 174 files
+2026-12-13 02:33:02,620 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:33:08,433 [    INFO] [1/174] sub-442571/sub-442571_ses-20190301T140324_behavior+ecephys+ogen.nwb: 207 issues
+2026-12-13 02:34:38,543 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:34:44,390 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:34:53,130 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:35:16,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:35:19,958 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:35:24,087 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:35:25,793 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'SC023_060219_side_face_475-0000': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'SC022_030319_side_face_656-0000': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-13 02:52:37,087 [    INFO] [2/174] sub-442571/sub-442571_ses-20190228T140832_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 02:55:50,396 [    INFO] [3/174] sub-442571/sub-442571_ses-20190227T134351_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 03:13:20,816 [    INFO] [4/174] sub-442571/sub-442571_ses-20190302T150148_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 03:24:37,603 [    INFO] [5/174] sub-449141/sub-449141_ses-20190601T175411_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 03:25:25,620 [    INFO] [6/174] sub-449141/sub-449141_ses-20190604T152447_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 03:27:31,409 [    INFO] [7/174] sub-449141/sub-449141_ses-20190602T155210_behavior+ecephys+image+ogen.nwb: 215 issues
+2026-12-13 03:28:36,762 [    INFO] [8/174] sub-442571/sub-442571_ses-20190303T144606_behavior+ecephys+image+ogen.nwb: 214 issues
+2026-12-13 03:36:59,506 [    INFO] [9/174] sub-449141/sub-449141_ses-20190531T161406_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 03:46:54,375 [    INFO] [10/174] sub-449141/sub-449141_ses-20190603T160047_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 03:46:58,065 [    INFO] [11/174] sub-440959/sub-440959_ses-20190226T140636_behavior+ecephys+image+ogen.nwb: 210 issues
+2026-12-13 03:48:40,030 [    INFO] [12/174] sub-440959/sub-440959_ses-20190225T142613_behavior+ecephys+image+ogen.nwb: 210 issues
+2026-12-13 04:03:00,176 [    INFO] [13/174] sub-440959/sub-440959_ses-20190223T173853_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 04:05:11,735 [    INFO] [14/174] sub-440959/sub-440959_ses-20190224T133648_behavior+ecephys+image+ogen.nwb: 210 issues
+2026-12-13 04:06:01,897 [    INFO] [15/174] sub-449141/sub-449141_ses-20190530T173316_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 04:08:56,585 [    INFO] [16/174] sub-440959/sub-440959_ses-20190221T140717_behavior+ecephys+image+ogen.nwb: 209 issues
+2026-12-13 04:10:32,167 [    INFO] [17/174] sub-440959/sub-440959_ses-20190220T134256_behavior+ecephys+image+ogen.nwb: 210 issues
+2026-12-13 04:10:44,625 [    INFO] [18/174] sub-455219/sub-455219_ses-20190807T134913_behavior+ecephys+ogen.nwb: 207 issues
+2026-12-13 04:19:49,392 [    INFO] [19/174] sub-440959/sub-440959_ses-20190219T121506_behavior+ecephys+image+ogen.nwb: 210 issues
+2026-12-13 04:21:14,940 [    INFO] [20/174] sub-440959/sub-440959_ses-20190222T130111_behavior+ecephys+image.nwb: 211 issues
+2026-12-13 04:45:24,409 [    INFO] [21/174] sub-441666/sub-441666_ses-20190516T152922_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 04:48:25,024 [    INFO] [22/174] sub-455219/sub-455219_ses-20190805T152117_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 04:48:41,028 [    INFO] [23/174] sub-484676/sub-484676_ses-20210421T141806_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 04:56:18,672 [    INFO] [24/174] sub-455219/sub-455219_ses-20190806T143015_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 04:58:40,105 [    INFO] [25/174] sub-441666/sub-441666_ses-20190514T154424_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:04:08,843 [    INFO] [26/174] sub-455219/sub-455219_ses-20190808T140448_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:04:23,675 [    INFO] [27/174] sub-484676/sub-484676_ses-20210415T121842_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:04:27,321 [    INFO] [28/174] sub-484676/sub-484676_ses-20210416T140326_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:04:27,631 [    INFO] [29/174] sub-484676/sub-484676_ses-20210414T121243_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:04:27,854 [    INFO] [30/174] sub-484676/sub-484676_ses-20210420T130906_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 05:04:31,158 [    INFO] [31/174] sub-484676/sub-484676_ses-20210419T130102_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 05:04:37,464 [    INFO] [32/174] sub-441666/sub-441666_ses-20190513T144253_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:09:19,964 [    INFO] [33/174] sub-441666/sub-441666_ses-20190515T153723_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:15:40,202 [    INFO] [34/174] sub-441666/sub-441666_ses-20190517T150543_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:15:51,494 [    INFO] [35/174] sub-479149/sub-479149_ses-20201209T115448_behavior+ecephys.nwb: 210 issues
+2026-12-13 05:15:52,436 [    INFO] [36/174] sub-479149/sub-479149_ses-20201217T120512_behavior+ecephys+ogen.nwb: 209 issues
+2026-12-13 05:15:52,751 [    INFO] [37/174] sub-479149/sub-479149_ses-20201218T113815_behavior+ecephys+ogen.nwb: 209 issues
+2026-12-13 05:15:53,410 [    INFO] [38/174] sub-479149/sub-479149_ses-20201211T110651_behavior+ecephys.nwb: 214 issues
+2026-12-13 05:15:54,090 [    INFO] [39/174] sub-479149/sub-479149_ses-20201210T113111_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:15:54,100 [    INFO] [40/174] sub-479149/sub-479149_ses-20201216T120333_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 05:15:55,291 [    INFO] [41/174] sub-479149/sub-479149_ses-20201214T120340_behavior+ecephys.nwb: 212 issues
+2026-12-13 05:16:07,358 [    INFO] [42/174] sub-480135/sub-480135_ses-20210226T161028_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:16:29,385 [    INFO] [43/174] sub-484676/sub-484676_ses-20210413T112028_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 05:16:41,682 [    INFO] [44/174] sub-480135/sub-480135_ses-20210303T161010_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:16:41,779 [    INFO] [45/174] sub-480135/sub-480135_ses-20210304T163309_behavior+ecephys+ogen.nwb: 209 issues
+2026-12-13 05:16:42,551 [    INFO] [46/174] sub-480135/sub-480135_ses-20210301T144130_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:16:43,254 [    INFO] [47/174] sub-480135/sub-480135_ses-20210302T140243_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:16:43,678 [    INFO] [48/174] sub-480135/sub-480135_ses-20210227T131716_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:16:44,639 [    INFO] [49/174] sub-480135/sub-480135_ses-20210225T155426_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:47:12,161 [    INFO] [50/174] sub-456772/sub-456772_ses-20191119T130822_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:47:30,669 [    INFO] [51/174] sub-456772/sub-456772_ses-20191120T115527_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:47:36,869 [    INFO] [52/174] sub-456772/sub-456772_ses-20191122T144855_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:48:35,582 [    INFO] [53/174] sub-456772/sub-456772_ses-20191123T135013_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:50:00,323 [    INFO] [54/174] sub-456772/sub-456772_ses-20191121T113844_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:50:58,685 [    INFO] [55/174] sub-456772/sub-456772_ses-20191119T115109_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:52:45,645 [    INFO] [56/174] sub-456772/sub-456772_ses-20191121T124405_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 05:52:56,455 [    INFO] [57/174] sub-480133/sub-480133_ses-20210101T123136_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 05:52:59,158 [    INFO] [58/174] sub-480133/sub-480133_ses-20201231T114638_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 05:52:59,656 [    INFO] [59/174] sub-480133/sub-480133_ses-20210103T133044_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 05:52:59,958 [    INFO] [60/174] sub-480133/sub-480133_ses-20201229T125330_behavior+ecephys.nwb: 212 issues
+2026-12-13 05:53:01,681 [    INFO] [61/174] sub-480133/sub-480133_ses-20210104T131503_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 06:01:05,651 [    INFO] [62/174] sub-456772/sub-456772_ses-20191123T145127_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 06:01:21,658 [    INFO] [63/174] sub-480133/sub-480133_ses-20201226T121710_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 06:01:23,401 [    INFO] [64/174] sub-480133/sub-480133_ses-20201230T112558_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 06:22:40,816 [    INFO] [65/174] sub-456772/sub-456772_ses-20191122T134226_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 06:22:51,861 [    INFO] [66/174] sub-480133/sub-480133_ses-20201225T114244_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 06:24:31,789 [    INFO] [67/174] sub-456772/sub-456772_ses-20191120T130334_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 06:24:40,763 [    INFO] [68/174] sub-440958/sub-440958_ses-20190216T162508_behavior+ecephys+ogen.nwb: 207 issues
+2026-12-13 06:24:42,631 [    INFO] [69/174] sub-480133/sub-480133_ses-20201224T122322_behavior+ecephys.nwb: 210 issues
+2026-12-13 06:24:51,103 [    INFO] [70/174] sub-480134/sub-480134_ses-20210112T130202_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 06:24:51,227 [    INFO] [71/174] sub-480134/sub-480134_ses-20210113T125455_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 06:24:54,947 [    INFO] [72/174] sub-480134/sub-480134_ses-20210110T134005_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 06:24:57,177 [    INFO] [73/174] sub-480134/sub-480134_ses-20210107T120825_behavior+ecephys+ogen.nwb: 213 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'SC017_021419_side_face_204-0000': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+2026-12-13 07:06:46,987 [    INFO] [74/174] sub-440958/sub-440958_ses-20190215T141028_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 07:06:58,807 [    INFO] [75/174] sub-480134/sub-480134_ses-20210111T122809_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:07:03,533 [    INFO] [76/174] sub-480134/sub-480134_ses-20210108T135220_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:07:09,668 [    INFO] [77/174] sub-440958/sub-440958_ses-20190214T123412_behavior+ecephys+image+ogen.nwb: 213 issues
+2026-12-13 07:07:22,948 [    INFO] [78/174] sub-480134/sub-480134_ses-20210106T125834_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:08:29,862 [    INFO] [79/174] sub-440958/sub-440958_ses-20190213T115547_behavior+ecephys+image+ogen.nwb: 211 issues
+2026-12-13 07:10:50,514 [    INFO] [80/174] sub-440958/sub-440958_ses-20190217T154414_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 07:10:59,430 [    INFO] [81/174] sub-440956/sub-440956_ses-20190208T133600_behavior+ecephys+ogen.nwb: 207 issues
+2026-12-13 07:11:01,123 [    INFO] [82/174] sub-440956/sub-440956_ses-20190210T155629_behavior+ecephys+ogen.nwb: 207 issues
+2026-12-13 07:11:04,573 [    INFO] [83/174] sub-484673/sub-484673_ses-20210504T121957_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:05,151 [    INFO] [84/174] sub-484673/sub-484673_ses-20210506T134206_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:05,516 [    INFO] [85/174] sub-484673/sub-484673_ses-20210427T145157_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:06,245 [    INFO] [86/174] sub-484673/sub-484673_ses-20210508T132858_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:13,980 [    INFO] [87/174] sub-484673/sub-484673_ses-20210428T133442_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:16,098 [    INFO] [88/174] sub-484673/sub-484673_ses-20210430T132651_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:11:17,989 [    INFO] [89/174] sub-484673/sub-484673_ses-20210505T131153_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:39:09,825 [    INFO] [90/174] sub-440956/sub-440956_ses-20190207T120657_behavior+ecephys+image+ogen.nwb: 212 issues
+2026-12-13 07:39:29,234 [    INFO] [91/174] sub-484673/sub-484673_ses-20210507T135524_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:51:04,609 [    INFO] [92/174] sub-440956/sub-440956_ses-20190209T150135_behavior+ecephys+image+ogen.nwb: 208 issues
+2026-12-13 07:51:17,477 [    INFO] [93/174] sub-480927/sub-480927_ses-20210228T131818_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:18,117 [    INFO] [94/174] sub-480927/sub-480927_ses-20210223T135753_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:18,897 [    INFO] [95/174] sub-484673/sub-484673_ses-20210429T131158_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:19,192 [    INFO] [96/174] sub-480927/sub-480927_ses-20210222T130313_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:19,922 [    INFO] [97/174] sub-480927/sub-480927_ses-20210225T115002_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:20,707 [    INFO] [98/174] sub-480927/sub-480927_ses-20210224T133042_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:21,354 [    INFO] [99/174] sub-480927/sub-480927_ses-20210226T133429_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:22,672 [    INFO] [100/174] sub-480927/sub-480927_ses-20210218T122535_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:30,693 [    INFO] [101/174] sub-479121/sub-479121_ses-20200928T141416_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:32,099 [    INFO] [102/174] sub-480927/sub-480927_ses-20210219T132453_behavior+ecephys+ogen.nwb: 209 issues
+2026-12-13 07:51:35,099 [    INFO] [103/174] sub-480927/sub-480927_ses-20210221T130859_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:35,257 [    INFO] [104/174] sub-479121/sub-479121_ses-20200925T153348_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:37,852 [    INFO] [105/174] sub-479121/sub-479121_ses-20200922T135318_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:37,888 [    INFO] [106/174] sub-480927/sub-480927_ses-20210220T124834_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:42,725 [    INFO] [107/174] sub-479121/sub-479121_ses-20200923T151145_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:51:45,557 [    INFO] [108/174] sub-479121/sub-479121_ses-20200924T134307_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:51:45,698 [    INFO] [109/174] sub-479121/sub-479121_ses-20200921T162104_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:51:46,008 [    INFO] [110/174] sub-484672/sub-484672_ses-20210321T131204_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:49,318 [    INFO] [111/174] sub-484672/sub-484672_ses-20210319T144211_behavior+ecephys+ogen.nwb: 211 issues
+2026-12-13 07:51:50,159 [    INFO] [112/174] sub-484672/sub-484672_ses-20210318T171131_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:51:50,230 [    INFO] [113/174] sub-484672/sub-484672_ses-20210324T143423_behavior+ecephys+ogen.nwb: 212 issues
+2026-12-13 07:51:51,247 [    INFO] [114/174] sub-484672/sub-484672_ses-20210322T122309_behavior+ecephys+ogen.nwb: 214 issues
+2026-12-13 07:51:56,316 [    INFO] [115/174] sub-484672/sub-484672_ses-20210323T121231_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:52:10,286 [    INFO] [116/174] sub-484677/sub-484677_ses-20210414T153241_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:52:12,461 [    INFO] [117/174] sub-484677/sub-484677_ses-20210415T161621_behavior+ecephys+ogen.nwb: 213 issues
+2026-12-13 07:52:16,233 [    INFO] [118/174] sub-484677/sub-484677_ses-20210413T150250_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:52:18,732 [    INFO] [119/174] sub-484677/sub-484677_ses-20210418T132006_behavior+ecephys+ogen.nwb: 215 issues
+2026-12-13 07:52:28,730 [    INFO] [120/174] sub-484677/sub-484677_ses-20210419T161140_behavior+ecephys+ogen.nwb: 215 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: ImageSeries 'SC016_021419_side_face_72-0000': Length of data does not match length of timestamps. Your data may be transposed. Time should be on the 0th dimension
+  warn(error_msg)
+INFO:    Cleaning up image...
